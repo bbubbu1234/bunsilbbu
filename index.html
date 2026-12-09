@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>분실물 보관·반환 관리 대장</title>
+    <title>분실물 찾기 프로그램</title>
     <meta
       name="description"
       content="분실물 등록, Firebase Firestore 실시간 보관 현황 관리 및 보관 기한·이관 대상 계산을 지원하는 단일 HTML 웹 애플리케이션입니다."
     />
-    <meta property="og:title" content="분실물 보관·반환 관리 대장" />
+    <meta property="og:title" content="분실물 찾기 프로그램" />
     <meta
       property="og:description"
       content="분실물 등록, Firebase Firestore 실시간 보관 현황 관리 및 보관 기한·이관 대상 계산을 지원하는 단일 HTML 웹 애플리케이션입니다."
@@ -152,6 +152,14 @@
         overflow: hidden;
         text-overflow: ellipsis;
         white-space: nowrap;
+      }
+
+      .creator-credit {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--text-muted);
+        white-space: nowrap;
+        flex-shrink: 0;
       }
 
       /* Main Layout */
@@ -714,7 +722,7 @@
     <!-- Top Navigation: 3-Zone Contract -->
     <header class="topbar">
       <div class="topbar-inner">
-        <a href="#top" class="brand-wordmark">분실물 관리 대장</a>
+        <a href="#top" class="brand-wordmark">분실물 찾기 프로그램</a>
 
         <nav class="nav-links" aria-label="주요 메뉴">
           <a href="#register-section" class="nav-link">분실물 등록</a>
@@ -723,6 +731,7 @@
         </nav>
 
         <div class="auth-zone">
+          <span class="creator-credit">제작자: 이현규</span>
           <span id="user-display" class="user-name" hidden></span>
           <button id="auth-btn" type="button" class="btn btn-dark btn-sm">
             Google 로그인
@@ -944,7 +953,7 @@
     </main>
 
     <footer class="footer">
-      <span>분실물 보관·반환 관리 대장</span>
+      <span>분실물 찾기 프로그램</span>
       <span>Firebase Firestore 연동 · 단일 HTML 정적 페이지</span>
     </footer>
 
