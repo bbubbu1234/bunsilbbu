@@ -1,0 +1,6 @@
+{
+  "name": "분실물 보관·반환 관리 대장",
+  "description": "분실물 등록, Firebase Firestore 실시간 보관 현황 관리 및 보관 기한·이관 대상 계산을 지원하는 단일 HTML 웹 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
